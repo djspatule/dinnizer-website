@@ -135,10 +135,12 @@ cat >> "$BLOG_OUT/index.html" << 'FOOTER'
     <span data-i18n="footer.copy">© 2026 Dinnizer SAS — All rights reserved.</span>
     &nbsp;·&nbsp;
     <a href="mailto:contact@dinnizer.com">contact@dinnizer.com</a>
+    &nbsp;·&nbsp;
+    <a href="/mentions-legales/" data-i18n="footer.legal">Legal notice</a>
   </div>
 </footer>
 
-<script src="../js/i18n.js?v=20260928" defer></script>
+<script src="../js/i18n.js?v=20261209" defer></script>
 </body>
 </html>
 FOOTER
